@@ -1,0 +1,35 @@
+# Local inputs and generated outputs
+local-inputs/
+/checkpoints/
+outputs/
+dist/
+models/
+meshes/
+*.pt
+*.pth
+*.onnx
+*.npz
+*.npy
+*.wasm
+*.[sS][tT][lL]
+*.[oO][bB][jJ]
+*.dae
+*.ply
+*.glb
+*.gltf
+*.mjb
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.pose
+*.parquet
+*.urdf
+
+# Published artifacts
+!/assets/meshes/
+!/assets/meshes/*.[sS][tT][lL]
+!/assets/g1.urdf

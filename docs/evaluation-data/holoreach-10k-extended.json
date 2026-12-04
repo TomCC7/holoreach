@@ -1,0 +1,1300 @@
+{
+  "checkpoint": "holoreach-10k.pt",
+  "checkpoint_sha256": "4245e3153e9c7bd225320c86f2e4ac2a247ef818bf7ec577ad94ee750b53ff5d",
+  "step": 10000,
+  "model_sha256": "193b27ed29b99b68947dbc6dab6e57ae4e8aef2d3badefaf03296eddcf67c939",
+  "backend": "native MuJoCo CPU",
+  "mujoco_version": "3.11.0",
+  "nominal_physics": true,
+  "initial_pose": "benchmark home posture",
+  "initial_qpos": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.45655059814453125,
+    0.8875847458839417,
+    0.3095497786998749,
+    -0.012327577918767929,
+    -0.036510128527879715,
+    0.019179390743374825,
+    0.03514867648482323,
+    -0.6674458980560303,
+    -0.27410808205604553,
+    0.10781662166118622,
+    -0.10177036374807358,
+    0.10113147646188736,
+    -0.6784693002700806,
+    0.5239219665527344,
+    -1.3844377994537354,
+    -0.0039028532337397337,
+    0.10534334927797318,
+    -0.07410385459661484
+  ],
+  "target_protocol": "Both (Linked): translate both wrist positions only; Full sees fixed non-wrist goals",
+  "dt_s": 0.02,
+  "horizon_s": 8.52,
+  "metrics": {
+    "peak": "50 Hz post-integration root tilt and absolute Euler pitch, including terminal frame",
+    "wrist": "final world position error averaged over both wrists (terminal frame if failed)",
+    "settle": "seconds after last jump until both wrists <=50 mm and base speed <=0.05 m/s for the entire remaining interval (at least 0.5 s)"
+  },
+  "cases": {
+    "partial_+x_0.6m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            0.6,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0010272864687150736,
+      "final_wrist_pos_err_mm": 3.918893167516172,
+      "final_per_wrist_err_mm": [
+        3.9326186030939234,
+        3.90516773193842
+      ],
+      "base_displacement_achieved_m": 0.5079563119925617,
+      "base_final_xy_m": [
+        0.5076778295056507,
+        -0.016817738299672532
+      ],
+      "base_along_first_step_m": 0.5076778295056507,
+      "base_peak_excursion_m": 0.5111701033653764,
+      "settle_time_s": 1.56,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_+x_0.6m",
+        "start_frame": 0
+      }
+    },
+    "partial_+x_1m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            1.0,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.009443263184548486,
+      "peak_pitch_deg": 0.00503991948543771,
+      "final_wrist_pos_err_mm": 3.9228320764926083,
+      "final_per_wrist_err_mm": [
+        3.9357709861639334,
+        3.9098931668212837
+      ],
+      "base_displacement_achieved_m": 0.9077424644713228,
+      "base_final_xy_m": [
+        0.9075872710866455,
+        -0.016784730142799745
+      ],
+      "base_along_first_step_m": 0.9075872710866455,
+      "base_peak_excursion_m": 0.9085832823459646,
+      "settle_time_s": 2.18,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_+x_1m",
+        "start_frame": 0
+      }
+    },
+    "partial_+x_1.5m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            1.5,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0010272864687150736,
+      "final_wrist_pos_err_mm": 3.928324705055929,
+      "final_per_wrist_err_mm": [
+        3.938163236257236,
+        3.9184861738546233
+      ],
+      "base_displacement_achieved_m": 1.4075210422958815,
+      "base_final_xy_m": [
+        1.40742134369573,
+        -0.01675248684197344
+      ],
+      "base_along_first_step_m": 1.40742134369573,
+      "base_peak_excursion_m": 1.4075210422958815,
+      "settle_time_s": 2.7600000000000002,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_+x_1.5m",
+        "start_frame": 0
+      }
+    },
+    "partial_+x_2m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            2.0,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0010272864687150736,
+      "final_wrist_pos_err_mm": 3.9329000729280414,
+      "final_per_wrist_err_mm": [
+        3.9389776125023976,
+        3.9268225333536857
+      ],
+      "base_displacement_achieved_m": 1.9073219844615972,
+      "base_final_xy_m": [
+        1.9072486016733308,
+        -0.016730924231781442
+      ],
+      "base_along_first_step_m": 1.9072486016733308,
+      "base_peak_excursion_m": 1.9073219844615972,
+      "settle_time_s": 3.02,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_+x_2m",
+        "start_frame": 0
+      }
+    },
+    "full_+x_0.6m": {
+      "mode": "full",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            0.6,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.008447101415509207,
+      "peak_pitch_deg": 0.002278265447736973,
+      "final_wrist_pos_err_mm": 16.87537566457706,
+      "final_per_wrist_err_mm": [
+        20.175848356371723,
+        13.574902972782402
+      ],
+      "base_displacement_achieved_m": 0.3734606750411409,
+      "base_final_xy_m": [
+        0.3710508905849384,
+        -0.04235696398833014
+      ],
+      "base_along_first_step_m": 0.3710508905849384,
+      "base_peak_excursion_m": 0.3734606750411409,
+      "settle_time_s": 1.0,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "full_+x_0.6m",
+        "start_frame": 0
+      }
+    },
+    "full_+x_1m": {
+      "mode": "full",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            1.0,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.008903534054471562,
+      "peak_pitch_deg": 0.0047283565226706485,
+      "final_wrist_pos_err_mm": 23.872179350577245,
+      "final_per_wrist_err_mm": [
+        30.002792226341143,
+        17.741566474813347
+      ],
+      "base_displacement_achieved_m": 0.6354780871852446,
+      "base_final_xy_m": [
+        0.634354618935634,
+        -0.03777058018675074
+      ],
+      "base_along_first_step_m": 0.634354618935634,
+      "base_peak_excursion_m": 0.6354780871852446,
+      "settle_time_s": 2.36,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "full_+x_1m",
+        "start_frame": 0
+      }
+    },
+    "full_+x_1.5m": {
+      "mode": "full",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            1.5,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.008447101415509207,
+      "peak_pitch_deg": 0.002278265447736973,
+      "final_wrist_pos_err_mm": 26.752801324601823,
+      "final_per_wrist_err_mm": [
+        33.64370353152409,
+        19.861899117679553
+      ],
+      "base_displacement_achieved_m": 1.0032213696611825,
+      "base_final_xy_m": [
+        1.0015110531386704,
+        -0.058555332685676954
+      ],
+      "base_along_first_step_m": 1.0015110531386704,
+      "base_peak_excursion_m": 1.0032213696611825,
+      "settle_time_s": 2.92,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "full_+x_1.5m",
+        "start_frame": 0
+      }
+    },
+    "full_+x_2m": {
+      "mode": "full",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            2.0,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.008447101415509207,
+      "peak_pitch_deg": 0.002278265447736973,
+      "final_wrist_pos_err_mm": 32.988591476597136,
+      "final_per_wrist_err_mm": [
+        38.24242570124174,
+        27.734757251952534
+      ],
+      "base_displacement_achieved_m": 1.3977677601376377,
+      "base_final_xy_m": [
+        1.3941379752834864,
+        -0.10066785560768719
+      ],
+      "base_along_first_step_m": 1.3941379752834864,
+      "base_peak_excursion_m": 1.3977677601376377,
+      "settle_time_s": 3.42,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "full_+x_2m",
+        "start_frame": 0
+      }
+    },
+    "partial_-x_1m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            -1.0,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0010272864687150736,
+      "final_wrist_pos_err_mm": 3.9188350538082797,
+      "final_per_wrist_err_mm": [
+        3.931842452753451,
+        3.905827654863108
+      ],
+      "base_displacement_achieved_m": 1.09244876497866,
+      "base_final_xy_m": [
+        -1.0923193165477219,
+        -0.0168170984452576
+      ],
+      "base_along_first_step_m": 1.0923193165477219,
+      "base_peak_excursion_m": 1.0926443586532684,
+      "settle_time_s": 2.86,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_-x_1m",
+        "start_frame": 0
+      }
+    },
+    "partial_-x_1.5m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            -1.5,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0010272864687150736,
+      "final_wrist_pos_err_mm": 3.922226444760431,
+      "final_per_wrist_err_mm": [
+        3.93610615434715,
+        3.908346735173712
+      ],
+      "base_displacement_achieved_m": 1.5924606080030956,
+      "base_final_xy_m": [
+        -1.5923723400049978,
+        -0.016766598599501015
+      ],
+      "base_along_first_step_m": 1.5923723400049978,
+      "base_peak_excursion_m": 1.592702954250027,
+      "settle_time_s": 3.2800000000000002,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_-x_1.5m",
+        "start_frame": 0
+      }
+    },
+    "partial_+y_1m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0010272864687150736,
+      "final_wrist_pos_err_mm": 3.947024083577342,
+      "final_per_wrist_err_mm": [
+        3.9335678823097884,
+        3.9604802848448957
+      ],
+      "base_displacement_achieved_m": 0.9878583894875861,
+      "base_final_xy_m": [
+        -0.09356441621389412,
+        0.9834174585086236
+      ],
+      "base_along_first_step_m": 0.9834174585086236,
+      "base_peak_excursion_m": 0.9878583894875861,
+      "settle_time_s": 3.02,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_+y_1m",
+        "start_frame": 0
+      }
+    },
+    "partial_+y_1.5m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            0.0,
+            1.5
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0010272864687150736,
+      "final_wrist_pos_err_mm": 3.936128799401135,
+      "final_per_wrist_err_mm": [
+        3.8972833460713767,
+        3.9749742527308936
+      ],
+      "base_displacement_achieved_m": 1.4862172000806386,
+      "base_final_xy_m": [
+        -0.09398445865939063,
+        1.4832425585001376
+      ],
+      "base_along_first_step_m": 1.4832425585001376,
+      "base_peak_excursion_m": 1.4862172000806386,
+      "settle_time_s": 3.5,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_+y_1.5m",
+        "start_frame": 0
+      }
+    },
+    "partial_-y_1m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            0.0,
+            -1.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.001104785764262387,
+      "final_wrist_pos_err_mm": 3.911306391551789,
+      "final_per_wrist_err_mm": [
+        3.9204237332261616,
+        3.902189049877417
+      ],
+      "base_displacement_achieved_m": 1.0210777455857252,
+      "base_final_xy_m": [
+        -0.09218770530774686,
+        -1.0169076602723175
+      ],
+      "base_along_first_step_m": 1.0169076602723175,
+      "base_peak_excursion_m": 1.0211720991047673,
+      "settle_time_s": 2.58,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_-y_1m",
+        "start_frame": 0
+      }
+    },
+    "partial_-y_1.5m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            0.0,
+            -1.5
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0023540251063459646,
+      "final_wrist_pos_err_mm": 3.907779956357132,
+      "final_per_wrist_err_mm": [
+        3.9159502275668,
+        3.899609685147463
+      ],
+      "base_displacement_achieved_m": 1.519723748351608,
+      "base_final_xy_m": [
+        -0.09210399864505697,
+        -1.5169301647529634
+      ],
+      "base_along_first_step_m": 1.5169301647529634,
+      "base_peak_excursion_m": 1.5197438344755974,
+      "settle_time_s": 3.12,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_-y_1.5m",
+        "start_frame": 0
+      }
+    },
+    "partial_+x_then_reverse_1.2m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            1.2,
+            0.0
+          ]
+        },
+        {
+          "t_s": 2.0,
+          "offset_xy_m": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0030986627617817816,
+      "final_wrist_pos_err_mm": 3.9218967078336227,
+      "final_per_wrist_err_mm": [
+        3.9132982723667245,
+        3.9304951433005217
+      ],
+      "base_displacement_achieved_m": 0.09407484293230278,
+      "base_final_xy_m": [
+        -0.0925574116755391,
+        -0.0168285952076285
+      ],
+      "base_along_first_step_m": -0.0925574116755391,
+      "base_peak_excursion_m": 1.0315101161796674,
+      "settle_time_s": 2.96,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_+x_then_reverse_1.2m",
+        "start_frame": 0
+      }
+    },
+    "partial_+x_2.5m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            2.5,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0010272864687150736,
+      "final_wrist_pos_err_mm": 3.9355735846661344,
+      "final_per_wrist_err_mm": [
+        3.934636492718937,
+        3.9365106766133313
+      ],
+      "base_displacement_achieved_m": 2.407109970192201,
+      "base_final_xy_m": [
+        2.4070517295746776,
+        -0.01674454389498779
+      ],
+      "base_along_first_step_m": 2.4070517295746776,
+      "base_peak_excursion_m": 2.407500014098404,
+      "settle_time_s": 3.2,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_+x_2.5m",
+        "start_frame": 0
+      }
+    },
+    "partial_+x_3m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            3.0,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0010272864687150736,
+      "final_wrist_pos_err_mm": 3.93419592273795,
+      "final_per_wrist_err_mm": [
+        3.9257299209450514,
+        3.9426619245308485
+      ],
+      "base_displacement_achieved_m": 2.9069624289789675,
+      "base_final_xy_m": [
+        2.906913772525778,
+        -0.016819113985236722
+      ],
+      "base_along_first_step_m": 2.906913772525778,
+      "base_peak_excursion_m": 2.9069624289789675,
+      "settle_time_s": 3.62,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_+x_3m",
+        "start_frame": 0
+      }
+    },
+    "partial_+x_5m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            5.0,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0010272864687150736,
+      "final_wrist_pos_err_mm": 3.8947141354983064,
+      "final_per_wrist_err_mm": [
+        3.8206565560847765,
+        3.968771714911836
+      ],
+      "base_displacement_achieved_m": 4.905645105855295,
+      "base_final_xy_m": [
+        4.905612553114734,
+        -0.017871298921814483
+      ],
+      "base_along_first_step_m": 4.905612553114734,
+      "base_peak_excursion_m": 4.905645105855295,
+      "settle_time_s": 5.5,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_+x_5m",
+        "start_frame": 0
+      }
+    },
+    "partial_-x_2.5m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            -2.5,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0010272864687150736,
+      "final_wrist_pos_err_mm": 3.9277699792759737,
+      "final_per_wrist_err_mm": [
+        3.93896980919847,
+        3.9165701493534777
+      ],
+      "base_displacement_achieved_m": 2.592563640402277,
+      "base_final_xy_m": [
+        -2.59250979343567,
+        -0.01670929310440965
+      ],
+      "base_along_first_step_m": 2.59250979343567,
+      "base_peak_excursion_m": 2.5927154458236217,
+      "settle_time_s": 3.94,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_-x_2.5m",
+        "start_frame": 0
+      }
+    },
+    "partial_-x_3m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            -3.0,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0010272864687150736,
+      "final_wrist_pos_err_mm": 3.924996268832139,
+      "final_per_wrist_err_mm": [
+        3.933520851311015,
+        3.916471686353262
+      ],
+      "base_displacement_achieved_m": 3.0924901651969825,
+      "base_final_xy_m": [
+        -3.0924448734816736,
+        -0.016736974546643406
+      ],
+      "base_along_first_step_m": 3.0924448734816736,
+      "base_peak_excursion_m": 3.092509726689379,
+      "settle_time_s": 4.28,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_-x_3m",
+        "start_frame": 0
+      }
+    },
+    "partial_-x_5m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            -5.0,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0010272864687150736,
+      "final_wrist_pos_err_mm": 3.908901364190219,
+      "final_per_wrist_err_mm": [
+        3.8860250069024618,
+        3.9317777214779763
+      ],
+      "base_displacement_achieved_m": 5.091995706786089,
+      "base_final_xy_m": [
+        -5.091967783966937,
+        -0.01686312458588462
+      ],
+      "base_along_first_step_m": 5.091967783966937,
+      "base_peak_excursion_m": 5.091995706786089,
+      "settle_time_s": 5.58,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_-x_5m",
+        "start_frame": 0
+      }
+    },
+    "partial_+y_2.5m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            0.0,
+            2.5
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0027221489820094978,
+      "final_wrist_pos_err_mm": 3.9024003593249033,
+      "final_per_wrist_err_mm": [
+        3.818595515470804,
+        3.986205203179003
+      ],
+      "base_displacement_achieved_m": 2.4845764912259654,
+      "base_final_xy_m": [
+        -0.09461170149551308,
+        2.482774449420014
+      ],
+      "base_along_first_step_m": 2.482774449420014,
+      "base_peak_excursion_m": 2.4845764912259654,
+      "settle_time_s": 4.22,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_+y_2.5m",
+        "start_frame": 0
+      }
+    },
+    "partial_+y_3m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            0.0,
+            3.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0031126844690566387,
+      "final_wrist_pos_err_mm": 3.861585657963896,
+      "final_per_wrist_err_mm": [
+        3.7397147753573874,
+        3.9834565405704043
+      ],
+      "base_displacement_achieved_m": 2.983707457014529,
+      "base_final_xy_m": [
+        -0.09497302537776042,
+        2.9821955525241304
+      ],
+      "base_along_first_step_m": 2.9821955525241304,
+      "base_peak_excursion_m": 2.983707457014529,
+      "settle_time_s": 4.6000000000000005,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_+y_3m",
+        "start_frame": 0
+      }
+    },
+    "partial_+y_5m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            0.0,
+            5.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0033781051650613085,
+      "final_wrist_pos_err_mm": 3.323920081076229,
+      "final_per_wrist_err_mm": [
+        3.0070882008042004,
+        3.6407519613482586
+      ],
+      "base_displacement_achieved_m": 4.973677547318948,
+      "base_final_xy_m": [
+        -0.09540697281171026,
+        4.972762396721115
+      ],
+      "base_along_first_step_m": 4.972762396721115,
+      "base_peak_excursion_m": 4.973677547318948,
+      "settle_time_s": 6.36,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_+y_5m",
+        "start_frame": 0
+      }
+    },
+    "partial_-y_2.5m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            0.0,
+            -2.5
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0015802632158847946,
+      "final_wrist_pos_err_mm": 3.901102309088185,
+      "final_per_wrist_err_mm": [
+        3.911937300880691,
+        3.8902673172956796
+      ],
+      "base_displacement_achieved_m": 2.518611824401481,
+      "base_final_xy_m": [
+        -0.09191645371221246,
+        -2.5169340252680295
+      ],
+      "base_along_first_step_m": 2.5169340252680295,
+      "base_peak_excursion_m": 2.518611824401481,
+      "settle_time_s": 3.56,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_-y_2.5m",
+        "start_frame": 0
+      }
+    },
+    "partial_-y_3m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            0.0,
+            -3.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0015250010141263223,
+      "final_wrist_pos_err_mm": 3.895976553942307,
+      "final_per_wrist_err_mm": [
+        3.9096330248000863,
+        3.8823200830845273
+      ],
+      "base_displacement_achieved_m": 3.0183006184973835,
+      "base_final_xy_m": [
+        -0.09174364444138297,
+        -3.016905985828246
+      ],
+      "base_along_first_step_m": 3.016905985828246,
+      "base_peak_excursion_m": 3.0183006184973835,
+      "settle_time_s": 3.94,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_-y_3m",
+        "start_frame": 0
+      }
+    },
+    "partial_-y_5m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            0.0,
+            -5.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 0.006587577982590749,
+      "peak_pitch_deg": 0.0016315719109182265,
+      "final_wrist_pos_err_mm": 3.846214260052682,
+      "final_per_wrist_err_mm": [
+        3.872374514982669,
+        3.8200540051226946
+      ],
+      "base_displacement_achieved_m": 5.016882955277816,
+      "base_final_xy_m": [
+        -0.08969554340241086,
+        -5.016081069565246
+      ],
+      "base_along_first_step_m": 5.016081069565246,
+      "base_peak_excursion_m": 5.016882955277816,
+      "settle_time_s": 5.8,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_-y_5m",
+        "start_frame": 0
+      }
+    },
+    "partial_rapid_reversal_1.5m": {
+      "mode": "partial",
+      "stages": [
+        {
+          "t_s": 0.24,
+          "offset_xy_m": [
+            1.5,
+            0.0
+          ]
+        },
+        {
+          "t_s": 1.44,
+          "offset_xy_m": [
+            -1.5,
+            0.0
+          ]
+        },
+        {
+          "t_s": 2.64,
+          "offset_xy_m": [
+            1.5,
+            0.0
+          ]
+        }
+      ],
+      "fell": false,
+      "terminated": false,
+      "termination_time_s": null,
+      "elapsed_s": 8.52,
+      "peak_tilt_deg": 2.342262821623904,
+      "peak_pitch_deg": 1.1518861393002955,
+      "final_wrist_pos_err_mm": 3.6524100866627003,
+      "final_per_wrist_err_mm": [
+        3.463476219763944,
+        3.8413439535614575
+      ],
+      "base_displacement_achieved_m": 1.4067256685164453,
+      "base_final_xy_m": [
+        1.406546512750695,
+        -0.022450254606537694
+      ],
+      "base_along_first_step_m": 1.406546512750695,
+      "base_peak_excursion_m": 1.4075552754109215,
+      "settle_time_s": 3.64,
+      "rsi": {
+        "floor_lift_m": 0.0,
+        "native_pos_max_mm": 2.0389558660107833e-05,
+        "native_ori_max_deg": 3.311417953104373e-07,
+        "aligned_pos_max_mm": 2.0389558660107833e-05,
+        "aligned_ori_max_deg": 3.311417953104373e-07,
+        "upper_q_correction_max_rad": 0.0,
+        "passed": true,
+        "attempts": 1,
+        "fallback": false,
+        "episode_id": "partial_rapid_reversal_1.5m",
+        "start_frame": 0
+      }
+    }
+  }
+}

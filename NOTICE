@@ -1,0 +1,23 @@
+HoloReach
+
+The Apache-2.0 LICENSE covers first-party source code. It does not grant
+rights to third-party robot assets, datasets or dependencies, or set terms
+for the pretrained policy artifacts.
+
+- Galaxea AI (Galaxea Dynamics): R1 Pro 2026 robot description and meshes.
+  The 38 bundled meshes match the upstream package at
+  https://github.com/userguide-galaxea/robot_descriptions/tree/a19269bcff8c7924dbdf205184f2934f835d60b8/r1pro_description/r1pro_g1z_2026_description
+  (package metadata declares BSD without specifying a variant). The MJCFs
+  are HoloReach adaptations for holonomic simulation and reference IK.
+- Unitree Robotics: G1 29-DoF URDF from https://github.com/unitreerobotics/unitree_ros
+  at revision 7c40519e02d7dd16c06b25fe3fa3b67fdeb7cd74 (BSD-3-Clause;
+  see third_party/Unitree-ROS-LICENSE.txt). UnifoLM WBT recordings are not
+  bundled and are governed by their source dataset terms.
+- SuperMimic: ETH Zurich, Chong Zhang. holoreach/capture.py adapts the
+  CUDA graph helper under MIT; see third_party/SuperMimic-LICENSE.txt.
+- LAFAN1: Ubisoft / Félix G. Harvey et al.; upstream motion dataset credit.
+- HEFT: upstream human-motion and retargeting project credit.
+- LeRobot / XVLA: Hugging Face LeRobot and the XVLA authors; ecosystem credit.
+- MuJoCo (Google DeepMind), ONNX Runtime (Microsoft), PyTorch, SciPy, NumPy,
+  MuJoCo Warp, NVIDIA Warp and TensorDict are external dependencies under
+  their respective licenses.

@@ -1,0 +1,3 @@
+# Runtime SHA-256 checks require the exact committed bytes.
+/assets/** -text
+/holoreach/actor-abi-v0.8.json -text

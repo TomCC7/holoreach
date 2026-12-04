@@ -1,0 +1,54 @@
+{
+  "id": "r1pro-teleop-actor-input-v0.8",
+  "state_history": {
+    "shape": [
+      "N",
+      10,
+      60
+    ],
+    "layout": [
+      "q_u18",
+      "dq_u18",
+      "omega_B3",
+      "a_prev21"
+    ],
+    "previous_action": "raw after exploration, before decoding"
+  },
+  "urr_goal": {
+    "shape": [
+      "N",
+      60
+    ],
+    "layout": "6 sites \u00d7 [p_B3,r6_B,visible]"
+  },
+  "raw_action": {
+    "shape": [
+      "N",
+      21
+    ],
+    "layout": [
+      "base_twist_logits3",
+      "q_des18_rad"
+    ]
+  },
+  "command": {
+    "layout": [
+      "vx_body_m_s",
+      "vy_body_m_s",
+      "wz_rad_s",
+      "q_des18_rad"
+    ],
+    "upper_ctrl": "q_des; no desired velocity",
+    "base_scale": [
+      1.5,
+      1.5,
+      2.5
+    ]
+  },
+  "actor_features": [
+    60,
+    64,
+    60,
+    18
+  ]
+}

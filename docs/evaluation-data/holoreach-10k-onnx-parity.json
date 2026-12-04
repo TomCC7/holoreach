@@ -1,0 +1,130 @@
+{
+  "checkpoint": "holoreach-10k.pt",
+  "checkpoint_sha256": "4245e3153e9c7bd225320c86f2e4ac2a247ef818bf7ec577ad94ee750b53ff5d",
+  "step": 10000,
+  "actor_hidden_dims": [
+    2048,
+    1024,
+    512,
+    256
+  ],
+  "pose_action_features": "measured_so3_residual_z",
+  "decoder_input": 296,
+  "goal_xy_softsign_r0": 1.0,
+  "model_sha256": "193b27ed29b99b68947dbc6dab6e57ae4e8aef2d3badefaf03296eddcf67c939",
+  "source_scope": "HoloReach portable exporter",
+  "onnx_path": "holoreach-10k.onnx",
+  "onnx_sha256": "c9a3c6b4745867545cd4dbf16485eaa8bc12b44f48f5c075f807ef690a2c198f",
+  "onnx_bytes": 14137044,
+  "abi": "r1pro-teleop-actor-input-v0.8",
+  "abi_sha256": "4995d5fa7e936f998a5b5b4759dfd0b4025ce5ce594052f556d76dee7b93ad6e",
+  "batches": [
+    1,
+    7,
+    24
+  ],
+  "max_abs_diff": 1.3113021850585938e-06,
+  "tolerance": 1e-05,
+  "results": {
+    "0.05m/full": {
+      "pytorch_vs_onnx_max_abs": {
+        "raw_action": 1.1920928955078125e-06,
+        "command": 1.1920928955078125e-06
+      },
+      "onnx_vs_r0_disabled_max_abs": {
+        "raw_action": 0.017826437950134277,
+        "command": 0.017826437950134277
+      }
+    },
+    "0.05m/partial": {
+      "pytorch_vs_onnx_max_abs": {
+        "raw_action": 1.3113021850585938e-06,
+        "command": 1.3113021850585938e-06
+      },
+      "onnx_vs_r0_disabled_max_abs": {
+        "raw_action": 0.0719941034913063,
+        "command": 0.10762260854244232
+      }
+    },
+    "1.5m/full": {
+      "pytorch_vs_onnx_max_abs": {
+        "raw_action": 8.344650268554688e-07,
+        "command": 8.344650268554688e-07
+      },
+      "onnx_vs_r0_disabled_max_abs": {
+        "raw_action": 1.004996418952942,
+        "command": 1.004996418952942
+      }
+    },
+    "1.5m/partial": {
+      "pytorch_vs_onnx_max_abs": {
+        "raw_action": 9.5367431640625e-07,
+        "command": 9.5367431640625e-07
+      },
+      "onnx_vs_r0_disabled_max_abs": {
+        "raw_action": 1.1882004737854004,
+        "command": 1.1882004737854004
+      }
+    },
+    "2m/full": {
+      "pytorch_vs_onnx_max_abs": {
+        "raw_action": 7.152557373046875e-07,
+        "command": 7.152557373046875e-07
+      },
+      "onnx_vs_r0_disabled_max_abs": {
+        "raw_action": 1.185791015625,
+        "command": 1.185791015625
+      }
+    },
+    "2m/partial": {
+      "pytorch_vs_onnx_max_abs": {
+        "raw_action": 7.152557373046875e-07,
+        "command": 7.152557373046875e-07
+      },
+      "onnx_vs_r0_disabled_max_abs": {
+        "raw_action": 1.2956020832061768,
+        "command": 1.2956020832061768
+      }
+    },
+    "3m/full": {
+      "pytorch_vs_onnx_max_abs": {
+        "raw_action": 8.940696716308594e-07,
+        "command": 8.940696716308594e-07
+      },
+      "onnx_vs_r0_disabled_max_abs": {
+        "raw_action": 1.4617347717285156,
+        "command": 1.4617347717285156
+      }
+    },
+    "3m/partial": {
+      "pytorch_vs_onnx_max_abs": {
+        "raw_action": 9.5367431640625e-07,
+        "command": 9.5367431640625e-07
+      },
+      "onnx_vs_r0_disabled_max_abs": {
+        "raw_action": 1.3680514097213745,
+        "command": 1.3680514097213745
+      }
+    },
+    "5m/full": {
+      "pytorch_vs_onnx_max_abs": {
+        "raw_action": 8.344650268554688e-07,
+        "command": 8.344650268554688e-07
+      },
+      "onnx_vs_r0_disabled_max_abs": {
+        "raw_action": 1.6001043319702148,
+        "command": 1.6001043319702148
+      }
+    },
+    "5m/partial": {
+      "pytorch_vs_onnx_max_abs": {
+        "raw_action": 7.152557373046875e-07,
+        "command": 7.152557373046875e-07
+      },
+      "onnx_vs_r0_disabled_max_abs": {
+        "raw_action": 1.369051456451416,
+        "command": 1.369051456451416
+      }
+    }
+  }
+}
